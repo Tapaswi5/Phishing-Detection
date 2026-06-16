@@ -1,0 +1,5 @@
+{
+  "name": "PhishShield AI",
+  "description": "An advanced educational phishing detection platform that helps users identify malicious URLs and learn about web security using AI-powered analysis.",
+  "requestFramePermissions": []
+}
